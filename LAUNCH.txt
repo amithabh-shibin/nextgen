@@ -1,0 +1,7 @@
+ANC NEXTGEN WEBSITE
+
+Preview: open index.html in a browser.
+Before uploading, replace https://example.com throughout the five HTML files, robots.txt and sitemap.xml with the live HTTPS domain (no trailing slash). These URLs power canonical tags, social previews, organisation data and the sitemap.
+Upload the website files and folders to the root of the domain. Keep the css, js and assets folders together.
+The testimonials and portraits are fictional samples. Replace with approved client quotes and portraits for verified customer reviews.
+The enquiry form opens WhatsApp with a draft message. The visitor must press Send.
